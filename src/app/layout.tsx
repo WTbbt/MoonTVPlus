@@ -1,4 +1,5 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
+import MicrosoftClarity from '@/components/MicrosoftClarity';
 
 import type { Metadata, Viewport } from 'next';
 import { Inter } from 'next/font/google';
@@ -486,6 +487,7 @@ export default async function RootLayout({
             </WatchRoomProvider>
           </SiteProvider>
         </ThemeProvider>
+       <MicrosoftClarity />
       </body>
     </html>
   );
